@@ -16,11 +16,11 @@
 
 ## 📝 Quote of the Day
 
-> *"Do not share the knowledge with which you have been blessed with everyone in general, as you do with some people in particular; and know that there are some men in whom Allah, may He he glorified, has placed hidden secrets, which they are forbidden to reveal."*
+> *"It Ain'T What You Don'T Know That Gets You Into Trouble. It'S What You Know For Sure That Just Ain'T So."*
 > 
-> **— Ali ibn Abi Talib (R.A)**
+> **— Mark Twain**
 
-<sub>Updated on November 21, 2026</sub>
+<sub>Updated on November 22, 2026</sub>
 
 </div>
 <!-- QUOTE:END -->
