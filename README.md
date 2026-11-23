@@ -16,11 +16,11 @@
 
 ## 📝 Quote of the Day
 
-> *"It Ain'T What You Don'T Know That Gets You Into Trouble. It'S What You Know For Sure That Just Ain'T So."*
+> *"Do not let your difficulties fill you with anxiety, after all it is only in the darkest nights that stars shine more brightly."*
 > 
-> **— Mark Twain**
+> **— Ali ibn Abi Talib (R.A)**
 
-<sub>Updated on November 22, 2026</sub>
+<sub>Updated on November 23, 2026</sub>
 
 </div>
 <!-- QUOTE:END -->
