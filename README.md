@@ -16,11 +16,11 @@
 
 ## 📝 Quote of the Day
 
-> *"Do not let your difficulties fill you with anxiety, after all it is only in the darkest nights that stars shine more brightly."*
+> *"India should walk on her own shadow - we must have our own development model."*
 > 
-> **— Ali ibn Abi Talib (R.A)**
+> **— Abdul Kalam**
 
-<sub>Updated on November 23, 2026</sub>
+<sub>Updated on November 24, 2026</sub>
 
 </div>
 <!-- QUOTE:END -->
