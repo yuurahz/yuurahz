@@ -16,11 +16,11 @@
 
 ## 📝 Quote of the Day
 
-> *"India should walk on her own shadow - we must have our own development model."*
+> *"O Allah do not give me in excess lest I may be disobedient."*
 > 
-> **— Abdul Kalam**
+> **— Umar ibn Al-Khattāb (R.A)**
 
-<sub>Updated on November 24, 2026</sub>
+<sub>Updated on November 25, 2026</sub>
 
 </div>
 <!-- QUOTE:END -->
