@@ -16,11 +16,11 @@
 
 ## 📝 Quote of the Day
 
-> *"O Allah do not give me in excess lest I may be disobedient."*
+> *"Hesitation Increases In Relation To Risk In Equal Proportion To Age."*
 > 
-> **— Umar ibn Al-Khattāb (R.A)**
+> **— Ernest Hemingway**
 
-<sub>Updated on November 25, 2026</sub>
+<sub>Updated on November 26, 2026</sub>
 
 </div>
 <!-- QUOTE:END -->
