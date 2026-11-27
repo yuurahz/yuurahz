@@ -16,11 +16,11 @@
 
 ## 📝 Quote of the Day
 
-> *"Hesitation Increases In Relation To Risk In Equal Proportion To Age."*
+> *"What Is Wanted Is Not The Will To Believe, But The Will To Find Out, Which Is The Exact Opposite."*
 > 
-> **— Ernest Hemingway**
+> **— Bertrand Russell**
 
-<sub>Updated on November 26, 2026</sub>
+<sub>Updated on November 27, 2026</sub>
 
 </div>
 <!-- QUOTE:END -->
