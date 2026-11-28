@@ -16,11 +16,11 @@
 
 ## 📝 Quote of the Day
 
-> *"What Is Wanted Is Not The Will To Believe, But The Will To Find Out, Which Is The Exact Opposite."*
+> *"You were born with potential. You were born with goodness and trust. You were born with ideals and dreams. You were born with greatness. You were born with wings. You are not meant for crawling, so don't. You have wings. Learn to use them and fly."*
 > 
-> **— Bertrand Russell**
+> **— Rumi**
 
-<sub>Updated on November 27, 2026</sub>
+<sub>Updated on November 28, 2026</sub>
 
 </div>
 <!-- QUOTE:END -->
