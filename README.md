@@ -16,11 +16,11 @@
 
 ## 📝 Quote of the Day
 
-> *"You were born with potential. You were born with goodness and trust. You were born with ideals and dreams. You were born with greatness. You were born with wings. You are not meant for crawling, so don't. You have wings. Learn to use them and fly."*
+> *"That which you do not wish for yourself, do not impose on others."*
 > 
-> **— Rumi**
+> **— Umar ibn Al-Khattāb (R.A)**
 
-<sub>Updated on November 28, 2026</sub>
+<sub>Updated on November 29, 2026</sub>
 
 </div>
 <!-- QUOTE:END -->
