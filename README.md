@@ -16,11 +16,11 @@
 
 ## 📝 Quote of the Day
 
-> *"That which you do not wish for yourself, do not impose on others."*
+> *"English is necessary as at present original works of science are in English. I believe that in two decades times original works of science will start coming out in our languages. Then we can move over like the Japanese."*
 > 
-> **— Umar ibn Al-Khattāb (R.A)**
+> **— Abdul Kalam**
 
-<sub>Updated on November 29, 2026</sub>
+<sub>Updated on November 30, 2026</sub>
 
 </div>
 <!-- QUOTE:END -->
