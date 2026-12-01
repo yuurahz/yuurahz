@@ -16,11 +16,11 @@
 
 ## 📝 Quote of the Day
 
-> *"English is necessary as at present original works of science are in English. I believe that in two decades times original works of science will start coming out in our languages. Then we can move over like the Japanese."*
+> *"We should remember that there are nations which meet more than 30 to 60% of their power requirements through the nuclear power system."*
 > 
 > **— Abdul Kalam**
 
-<sub>Updated on November 30, 2026</sub>
+<sub>Updated on December 01, 2026</sub>
 
 </div>
 <!-- QUOTE:END -->
