@@ -16,11 +16,11 @@
 
 ## 📝 Quote of the Day
 
-> *"We should remember that there are nations which meet more than 30 to 60% of their power requirements through the nuclear power system."*
+> *"I Wish To Preach, Not The Doctrine Of Ignoble Ease, But The Doctrine Of The Strenuous Life."*
 > 
-> **— Abdul Kalam**
+> **— Theodore Roosevelt**
 
-<sub>Updated on December 01, 2026</sub>
+<sub>Updated on December 02, 2026</sub>
 
 </div>
 <!-- QUOTE:END -->
