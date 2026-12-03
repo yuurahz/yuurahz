@@ -16,11 +16,11 @@
 
 ## 📝 Quote of the Day
 
-> *"I Wish To Preach, Not The Doctrine Of Ignoble Ease, But The Doctrine Of The Strenuous Life."*
+> *"I run on the road long before I dance under the lights."*
 > 
-> **— Theodore Roosevelt**
+> **— Muhammad Ali**
 
-<sub>Updated on December 02, 2026</sub>
+<sub>Updated on December 03, 2026</sub>
 
 </div>
 <!-- QUOTE:END -->
