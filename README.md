@@ -16,11 +16,11 @@
 
 ## 📝 Quote of the Day
 
-> *"I run on the road long before I dance under the lights."*
+> *"There Are Two Sides To Every Issue: One Side Is Right And The Other Is Wrong, But The Middle Is Always Evil."*
 > 
-> **— Muhammad Ali**
+> **— Ayn Rand**
 
-<sub>Updated on December 03, 2026</sub>
+<sub>Updated on December 04, 2026</sub>
 
 </div>
 <!-- QUOTE:END -->
