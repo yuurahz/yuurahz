@@ -16,11 +16,11 @@
 
 ## 📝 Quote of the Day
 
-> *"There Are Two Sides To Every Issue: One Side Is Right And The Other Is Wrong, But The Middle Is Always Evil."*
+> *"If you want to control other people, first control yourself."*
 > 
-> **— Ayn Rand**
+> **— Abu Bakr (R.A)**
 
-<sub>Updated on December 04, 2026</sub>
+<sub>Updated on December 05, 2026</sub>
 
 </div>
 <!-- QUOTE:END -->
