@@ -16,11 +16,11 @@
 
 ## 📝 Quote of the Day
 
-> *"If you want to control other people, first control yourself."*
+> *"All loves are a bridge to Divine love. Yet, those who have not had a taste of it do not know!"*
 > 
-> **— Abu Bakr (R.A)**
+> **— Rumi**
 
-<sub>Updated on December 05, 2026</sub>
+<sub>Updated on December 06, 2026</sub>
 
 </div>
 <!-- QUOTE:END -->
