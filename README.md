@@ -16,11 +16,11 @@
 
 ## 📝 Quote of the Day
 
-> *"All loves are a bridge to Divine love. Yet, those who have not had a taste of it do not know!"*
+> *"Sleeping Is No Mean Art: For Its Sake One Must Stay Awake All Day."*
 > 
-> **— Rumi**
+> **— Friedrich Nietzsche**
 
-<sub>Updated on December 06, 2026</sub>
+<sub>Updated on December 07, 2026</sub>
 
 </div>
 <!-- QUOTE:END -->
