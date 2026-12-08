@@ -16,11 +16,11 @@
 
 ## 📝 Quote of the Day
 
-> *"Sleeping Is No Mean Art: For Its Sake One Must Stay Awake All Day."*
+> *"It Is From Books That Wise People Derive Consolation In The Troubles Of Life."*
 > 
-> **— Friedrich Nietzsche**
+> **— Victor Hugo**
 
-<sub>Updated on December 07, 2026</sub>
+<sub>Updated on December 08, 2026</sub>
 
 </div>
 <!-- QUOTE:END -->
