@@ -16,11 +16,11 @@
 
 ## 📝 Quote of the Day
 
-> *"It Is From Books That Wise People Derive Consolation In The Troubles Of Life."*
+> *"The Only True Wisdom Is In Knowing You Know Nothing."*
 > 
-> **— Victor Hugo**
+> **— Socrates**
 
-<sub>Updated on December 08, 2026</sub>
+<sub>Updated on December 09, 2026</sub>
 
 </div>
 <!-- QUOTE:END -->
