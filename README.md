@@ -16,11 +16,11 @@
 
 ## 📝 Quote of the Day
 
-> *"The Only True Wisdom Is In Knowing You Know Nothing."*
+> *"Know thyself, and thou shalt know God."*
 > 
-> **— Socrates**
+> **— Ali ibn Abi Talib (R.A)**
 
-<sub>Updated on December 09, 2026</sub>
+<sub>Updated on December 10, 2026</sub>
 
 </div>
 <!-- QUOTE:END -->
