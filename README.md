@@ -16,11 +16,11 @@
 
 ## 📝 Quote of the Day
 
-> *"Know thyself, and thou shalt know God."*
+> *"In The Business World, The Rearview Mirror Is Always Clearer Than The Windshield."*
 > 
-> **— Ali ibn Abi Talib (R.A)**
+> **— Warren Buffett**
 
-<sub>Updated on December 10, 2026</sub>
+<sub>Updated on December 11, 2026</sub>
 
 </div>
 <!-- QUOTE:END -->
