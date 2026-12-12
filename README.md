@@ -16,11 +16,11 @@
 
 ## 📝 Quote of the Day
 
-> *"In The Business World, The Rearview Mirror Is Always Clearer Than The Windshield."*
+> *"The Past Is A Ghost, The Future A Dream, And All We Ever Have Is Now."*
 > 
-> **— Warren Buffett**
+> **— Bill Cosby**
 
-<sub>Updated on December 11, 2026</sub>
+<sub>Updated on December 12, 2026</sub>
 
 </div>
 <!-- QUOTE:END -->
