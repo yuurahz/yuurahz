@@ -16,11 +16,11 @@
 
 ## 📝 Quote of the Day
 
-> *"The Past Is A Ghost, The Future A Dream, And All We Ever Have Is Now."*
+> *"O Love, O pure deep Love, be here, be now, be all..."*
 > 
-> **— Bill Cosby**
+> **— Rumi**
 
-<sub>Updated on December 12, 2026</sub>
+<sub>Updated on December 13, 2026</sub>
 
 </div>
 <!-- QUOTE:END -->
