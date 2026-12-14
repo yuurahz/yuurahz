@@ -16,11 +16,11 @@
 
 ## 📝 Quote of the Day
 
-> *"O Love, O pure deep Love, be here, be now, be all..."*
+> *"He Who Has Never Learned To Obey Cannot Be A Good Commander."*
 > 
-> **— Rumi**
+> **— Aristotle**
 
-<sub>Updated on December 13, 2026</sub>
+<sub>Updated on December 14, 2026</sub>
 
 </div>
 <!-- QUOTE:END -->
