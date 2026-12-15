@@ -16,11 +16,11 @@
 
 ## 📝 Quote of the Day
 
-> *"He Who Has Never Learned To Obey Cannot Be A Good Commander."*
+> *"Don't read success stories, you will only get a message. Read failure stories, you will get some ideas to get success."*
 > 
-> **— Aristotle**
+> **— Abdul Kalam**
 
-<sub>Updated on December 14, 2026</sub>
+<sub>Updated on December 15, 2026</sub>
 
 </div>
 <!-- QUOTE:END -->
