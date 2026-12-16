@@ -16,11 +16,11 @@
 
 ## 📝 Quote of the Day
 
-> *"Don't read success stories, you will only get a message. Read failure stories, you will get some ideas to get success."*
+> *"Be A Yardstick Of Quality. Some People Aren'T Used To An Environment Where Excellence Is Expected."*
 > 
-> **— Abdul Kalam**
+> **— Steve Jobs**
 
-<sub>Updated on December 15, 2026</sub>
+<sub>Updated on December 16, 2026</sub>
 
 </div>
 <!-- QUOTE:END -->
