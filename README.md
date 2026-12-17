@@ -16,11 +16,11 @@
 
 ## 📝 Quote of the Day
 
-> *"Be A Yardstick Of Quality. Some People Aren'T Used To An Environment Where Excellence Is Expected."*
+> *"There Is No More Lovely, Friendly And Charming Relationship, Communion Or Company Than A Good Marriage."*
 > 
-> **— Steve Jobs**
+> **— Martin Luther**
 
-<sub>Updated on December 16, 2026</sub>
+<sub>Updated on December 17, 2026</sub>
 
 </div>
 <!-- QUOTE:END -->
