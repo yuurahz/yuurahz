@@ -16,11 +16,11 @@
 
 ## 📝 Quote of the Day
 
-> *"There Is No More Lovely, Friendly And Charming Relationship, Communion Or Company Than A Good Marriage."*
+> *"No wealth like education and no poverty like ignorance."*
 > 
-> **— Martin Luther**
+> **— Ali ibn Abi Talib (R.A)**
 
-<sub>Updated on December 17, 2026</sub>
+<sub>Updated on December 18, 2026</sub>
 
 </div>
 <!-- QUOTE:END -->
