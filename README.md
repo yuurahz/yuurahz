@@ -16,11 +16,11 @@
 
 ## 📝 Quote of the Day
 
-> *"No wealth like education and no poverty like ignorance."*
+> *"For Where God Built A Church, There The Devil Would Also Build A Chapel."*
 > 
-> **— Ali ibn Abi Talib (R.A)**
+> **— Martin Luther**
 
-<sub>Updated on December 18, 2026</sub>
+<sub>Updated on December 19, 2026</sub>
 
 </div>
 <!-- QUOTE:END -->
