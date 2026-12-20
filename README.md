@@ -16,11 +16,11 @@
 
 ## 📝 Quote of the Day
 
-> *"For Where God Built A Church, There The Devil Would Also Build A Chapel."*
+> *"Every day is different, and some days are better than others, but no matter how challenging the day, I get up and live it."*
 > 
-> **— Martin Luther**
+> **— Muhammad Ali**
 
-<sub>Updated on December 19, 2026</sub>
+<sub>Updated on December 20, 2026</sub>
 
 </div>
 <!-- QUOTE:END -->
