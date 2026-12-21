@@ -16,11 +16,11 @@
 
 ## 📝 Quote of the Day
 
-> *"Every day is different, and some days are better than others, but no matter how challenging the day, I get up and live it."*
+> *"The outcome of fear is disappointment and shyness is frustration."*
 > 
-> **— Muhammad Ali**
+> **— Ali ibn Abi Talib (R.A)**
 
-<sub>Updated on December 20, 2026</sub>
+<sub>Updated on December 21, 2026</sub>
 
 </div>
 <!-- QUOTE:END -->
