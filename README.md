@@ -16,11 +16,11 @@
 
 ## 📝 Quote of the Day
 
-> *"The outcome of fear is disappointment and shyness is frustration."*
+> *"I fear the day when the Kuffar are proud of their falsehood, and the Muslims are shy of their faith."*
 > 
-> **— Ali ibn Abi Talib (R.A)**
+> **— Umar ibn Al-Khattāb (R.A)**
 
-<sub>Updated on December 21, 2026</sub>
+<sub>Updated on December 22, 2026</sub>
 
 </div>
 <!-- QUOTE:END -->
