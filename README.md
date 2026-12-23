@@ -16,11 +16,11 @@
 
 ## 📝 Quote of the Day
 
-> *"I fear the day when the Kuffar are proud of their falsehood, and the Muslims are shy of their faith."*
+> *"Let silence take you to the core of life."*
 > 
-> **— Umar ibn Al-Khattāb (R.A)**
+> **— Rumi**
 
-<sub>Updated on December 22, 2026</sub>
+<sub>Updated on December 23, 2026</sub>
 
 </div>
 <!-- QUOTE:END -->
