@@ -16,11 +16,11 @@
 
 ## 📝 Quote of the Day
 
-> *"Let silence take you to the core of life."*
+> *"Thinking should become your capital asset, no matter whatever ups and downs you come across in your life."*
 > 
-> **— Rumi**
+> **— Abdul Kalam**
 
-<sub>Updated on December 23, 2026</sub>
+<sub>Updated on December 24, 2026</sub>
 
 </div>
 <!-- QUOTE:END -->
