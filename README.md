@@ -16,11 +16,11 @@
 
 ## 📝 Quote of the Day
 
-> *"Thinking should become your capital asset, no matter whatever ups and downs you come across in your life."*
+> *"Inside you there's an artist you don't know about."*
 > 
-> **— Abdul Kalam**
+> **— Rumi**
 
-<sub>Updated on December 24, 2026</sub>
+<sub>Updated on December 25, 2026</sub>
 
 </div>
 <!-- QUOTE:END -->
