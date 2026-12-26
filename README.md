@@ -16,11 +16,11 @@
 
 ## 📝 Quote of the Day
 
-> *"Inside you there's an artist you don't know about."*
+> *"Two things cause people to be destroyed: fear of poverty and seeking superiority through pride."*
 > 
-> **— Rumi**
+> **— Ali ibn Abi Talib (R.A)**
 
-<sub>Updated on December 25, 2026</sub>
+<sub>Updated on December 26, 2026</sub>
 
 </div>
 <!-- QUOTE:END -->
