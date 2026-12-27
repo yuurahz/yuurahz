@@ -16,11 +16,11 @@
 
 ## 📝 Quote of the Day
 
-> *"Two things cause people to be destroyed: fear of poverty and seeking superiority through pride."*
+> *"Everything That We See Is A Shadow Cast By That Which We Do Not See."*
 > 
-> **— Ali ibn Abi Talib (R.A)**
+> **— Martin Luther King, Jr.**
 
-<sub>Updated on December 26, 2026</sub>
+<sub>Updated on December 27, 2026</sub>
 
 </div>
 <!-- QUOTE:END -->
