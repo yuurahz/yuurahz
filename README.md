@@ -16,11 +16,11 @@
 
 ## 📝 Quote of the Day
 
-> *"Everything That We See Is A Shadow Cast By That Which We Do Not See."*
+> *"We Are What We Believe We Are."*
 > 
-> **— Martin Luther King, Jr.**
+> **— C. S. Lewis**
 
-<sub>Updated on December 27, 2026</sub>
+<sub>Updated on December 28, 2026</sub>
 
 </div>
 <!-- QUOTE:END -->
