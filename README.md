@@ -16,11 +16,11 @@
 
 ## 📝 Quote of the Day
 
-> *"We Are What We Believe We Are."*
+> *"You Can Have No Dominion Greater Or Less Than That Over Yourself."*
 > 
-> **— C. S. Lewis**
+> **— Leonardo Da Vinci**
 
-<sub>Updated on December 28, 2026</sub>
+<sub>Updated on December 29, 2026</sub>
 
 </div>
 <!-- QUOTE:END -->
