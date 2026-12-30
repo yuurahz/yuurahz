@@ -16,11 +16,11 @@
 
 ## 📝 Quote of the Day
 
-> *"You Can Have No Dominion Greater Or Less Than That Over Yourself."*
+> *"Think Of All The Beauty Still Left Around You And Be Happy."*
 > 
-> **— Leonardo Da Vinci**
+> **— Anne Frank**
 
-<sub>Updated on December 29, 2026</sub>
+<sub>Updated on December 30, 2026</sub>
 
 </div>
 <!-- QUOTE:END -->
