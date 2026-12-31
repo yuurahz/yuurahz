@@ -16,11 +16,11 @@
 
 ## 📝 Quote of the Day
 
-> *"Think Of All The Beauty Still Left Around You And Be Happy."*
+> *"I Think It'S Nice For Women To Try To Be Sexy For Their Man."*
 > 
-> **— Anne Frank**
+> **— Salma Hayek**
 
-<sub>Updated on December 30, 2026</sub>
+<sub>Updated on December 31, 2026</sub>
 
 </div>
 <!-- QUOTE:END -->
