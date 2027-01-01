@@ -16,11 +16,11 @@
 
 ## 📝 Quote of the Day
 
-> *"I Think It'S Nice For Women To Try To Be Sexy For Their Man."*
+> *"A Lie Gets Halfway Around The World Before The Truth Has A Chance To Get Its Pants On."*
 > 
-> **— Salma Hayek**
+> **— Winston Churchill**
 
-<sub>Updated on December 31, 2026</sub>
+<sub>Updated on January 01, 2027</sub>
 
 </div>
 <!-- QUOTE:END -->
