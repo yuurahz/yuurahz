@@ -16,11 +16,11 @@
 
 ## 📝 Quote of the Day
 
-> *"A Lie Gets Halfway Around The World Before The Truth Has A Chance To Get Its Pants On."*
+> *"We Can Complain Because Rose Bushes Have Thorns, Or Rejoice Because Thorn Bushes Have Roses."*
 > 
-> **— Winston Churchill**
+> **— Abraham Lincoln**
 
-<sub>Updated on January 01, 2027</sub>
+<sub>Updated on January 02, 2027</sub>
 
 </div>
 <!-- QUOTE:END -->
